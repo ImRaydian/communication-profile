@@ -1,46 +1,26 @@
-# Astro Starter Kit: Basics
+<h1 align="center">Welcome to communication-profile 👋</h1>
+<p>
+  <a href="https://www.gnu.org/licenses/gpl-3.0.en.html" target="_blank">
+    <img alt="License: GPL--3.0" src="https://img.shields.io/badge/License-GPL--3.0-yellow.svg" />
+  </a>
+</p>
 
-```sh
-npm create astro@latest -- --template basics
-```
+> A place to tell people how & how not to talk to you! Mainly for Neurodivergent people :D
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+### 🏠 [Homepage](https://comm.stanfoc.dev)
 
-## 🚀 Project Structure
+## 🤝 Contributing
 
-Inside of your Astro project, you'll see the following folders and files:
+Contributions, issues and feature requests are welcome!<br />Feel free to check [issues page](https://github.com/ImRaydian/communication-profile/issues). You can also take a look at the [contributing guide](https://github.com/ImRaydian/communication-profile/blob/9c14bdc931fcdbe65ce571816a800477b3a4d58d/CONTRIBUTING.md).
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
+## Show your support
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+Give a ⭐️ if this project helped you!
 
-## 🧞 Commands
+## 📝 License
 
-All commands are run from the root of the project, from a terminal:
+Copyright © 2026 [Raydian](https://github.com/ImRaydian).<br />
+This project is [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html) licensed.
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+***
+_This README was generated with ❤️ by [readme-md-generator](https://github.com/kefranabg/readme-md-generator)_
