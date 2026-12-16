@@ -2,8 +2,128 @@
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout title="Communication Colour">
-	<section id="content">
-		<p>Hi</p>
-	</section>
+<Layout title="Make a communication profile">
+    <section id="content">
+        <h1>Make a communication profile!</h1>
+        <p><i>It's kinda like pronouns.page but for communication :D</i></p>
+        <h2>Don't forget to bookmark the profile URL once you make it so you don't lose it</h2>
+
+        <p>
+            <a href="https://github.com/ImRaydian/communication-profile">Request new features on github!</a><br>
+            <a href="https://tonetags.xyz">Also check out tonetags.xyz!</a>
+        </p>
+
+        <p>
+            You can copy & paste examples or write your own<br>
+            If you are on a phone try rotating into landscape<br>
+            Also everything here is optional :P
+        </p>
+        
+          <form method="GET" action="/profile/v1">
+            <div class="cards">
+                <div class="card">
+                    <label>Name: <input name="name"></label><br>
+                    <label>About me: <input name="about"></label><br>
+                    <p>Note: The about me should be 1 sentence</p>
+                </div>
+
+                <div class="card">
+                    <!-- Capping links at 3 because then this will become linktree -->
+                    <label>Link #1: <input name="linka"></label><br>
+                    <label>Link #2: <input name="linkb"></label><br>
+                    <label>Link #3: <input name="linkc"></label><br>
+                    <p>
+                        Examples:<br>
+                        <a href="https://pronouns.page">pronouns.page (or other similar site)</a><br>
+                        <a href="https://cake.avris.it/">Attraction Layer Cake</a><br>
+                        Your personal website<br>
+                    </p>
+                </div>
+                
+                <div class="card">
+                    <label>Implied meaning: <input name="implied"></label><br>
+                    <p>
+                        Examples:<br>
+                        I tend to take things literally<br>
+                        I can understand implied meaning<br>
+                    </p>
+                </div>
+                
+                <div class="card">
+                    <label>Nudges: <input name="nudges"></label><br>
+                    <p>
+                        Examples:<br>
+                        Feel free to send the message again if I haven't responded<br> <!-- TODO: "the message" is bad wording -->
+                        Please don't resend messages
+                    </p>
+                </div>
+                
+                <div class="card">
+                    <label>Quiet: <input name="quiet"></label><br>
+                    <p>
+                        Examples:<br>
+                        If I go quiet please check in on me <br>
+                        If I go quiet leave me alone for a moment<br><br>
+                        Note: You might want to start your message with "If I go quiet" for context
+                    </p>
+                </div>
+
+                <div class="card">
+                    <label>Communication methods: <input name="methods"></label><br>
+                    <p>
+                        Examples:<br>
+                        Just text me<br>
+                        Calls are fine as long as you message me first<br>
+                        Call me only if it's urgent<br>
+                        Use any communication method
+                    </p>
+                </div>
+
+                <div class="card">
+                    <!-- TODO: Allow user to add as many as they want. -->
+                    <label>Triggers #1 <input name="triggera"></label><br>
+                    <label>Triggers #2 <input name="triggerb"></label><br>
+                    <label>Triggers #3 <input name="triggerc"></label><br>
+                    <p>
+                        Examples:<br>
+                        Crowded spaces<br>
+                        Loud sounds<br>
+                        Strong smells<br>
+                        Multitasking<br>
+                    </p>
+                </div>
+
+                <div class="card">
+                    <p><strong>Customization:</strong></p>
+                    <label>Add a TBH Creature to your page <input type="checkbox" name="custom_tbh"></label><br>
+                </div>
+            </div>
+            <p><i>Click here to see an example profile</i></p>
+            <br><button type="submit">Generate!</button>
+
+        </form>
+    </section>
+
+    <style>
+		#content {
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            padding: 2rem;
+        }
+
+        .card {
+            padding: 0.5rem;
+            text-align: center;
+            border: 3px solid rgba(109, 13, 157, 0.599);
+            border-radius: 20;
+            background-color: rgba(146, 9, 215, 0.152);
+        }
+	</style>
 </Layout>

@@ -1,0 +1,94 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import custom_tbh from '../../../assets/tbh.jpg';
+---
+
+<Layout title="Communication Profile">
+	<section id="content">
+		<h1 id="name">My page:</h1>
+		<p id="about"></p>
+
+		<img id="custom_tbh" alt="TBH Creature" src={ custom_tbh.src } width=88 hidden>
+
+		<p><a id="linka"></a></p>
+		<p><a id="linkb"></a></p>
+		<p><a id="linkc"></a></p>
+
+		<p>---</p>
+
+		<p id="implied"></p>
+		<p id="nudges"></p>
+		<p id="implied"></p>
+		<p id="quiet"></p>
+		<p id="methods"></p>
+
+		<h2 id="triggers">Triggers:</h2>
+		<p id="triggera"></p>
+		<p id="triggerb"></p>
+		<p id="triggerc"></p>
+		
+		<p>---</p>
+
+		<p><i><a href="/">Click here to make your own profile!</a></i></p>
+
+	</section>
+
+	<style>
+		#content {
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+        }
+	</style>
+
+	<script>
+		const params = new URLSearchParams(window.location.search);
+		
+		const name = params.get("name") ?? "User";
+		const about = params.get("about") ?? "";
+
+		const linka = params.get("linka") ?? ""; // It is going a, b, c, etc. if you couldn't tell
+		const linkb = params.get("linkb") ?? "";
+		const linkc = params.get("linkc") ?? "";
+
+		const implied = params.get("implied") ?? "";
+		const nudges = params.get("nudges") ?? "";
+		const quiet = params.get("quiet") ?? "";
+		const methods = params.get("methods") ?? "";
+
+		const triggera = params.get("triggera") ?? ""; // Same here
+		const triggerb = params.get("triggerb") ?? ""; 
+		const triggerc = params.get("triggerc") ?? ""; 
+
+		const custom_tbh = params.get("custom_tbh") ?? "off";
+
+		document.getElementById("name").textContent = `${name}'s communication profile:`;
+		document.getElementById("about").textContent = `${about}`;
+		
+		document.getElementById("implied").textContent = `${implied}`;
+		document.getElementById("nudges").textContent = `${nudges}`;
+		document.getElementById("quiet").textContent = `${quiet}`;
+		document.getElementById("methods").textContent = `${methods}`;
+		
+		document.getElementById("linka").textContent = `${linka}`;
+		document.getElementById("linka").href = `${linka}`;
+
+		document.getElementById("linkb").textContent = `${linkb}`;
+		document.getElementById("linkb").href = `${linkb}`;
+
+		document.getElementById("linkc").textContent = `${linkc}`;
+		document.getElementById("linkc").href = `${linkc}`
+		
+		document.getElementById("triggera").textContent = `${triggera}`;
+		document.getElementById("triggerb").textContent = `${triggerb}`;
+		document.getElementById("triggerc").textContent = `${triggerc}`;
+
+		if (!triggera) {
+			document.getElementById("triggers").hidden = true
+		}
+
+		if (custom_tbh == "on") {
+			document.getElementById("custom_tbh").hidden = false
+		}
+	</script>
+</Layout>
