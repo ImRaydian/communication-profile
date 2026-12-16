@@ -3,7 +3,7 @@
   <a href="https://www.gnu.org/licenses/gpl-3.0.en.html" target="_blank">
     <img alt="License: GPL--3.0" src="https://img.shields.io/badge/License-GPL--3.0-yellow.svg" />
   </a>
-  <a href="https://gitmoji.dev">
+    <a href="https://gitmoji.dev">
   <img
     src="https://img.shields.io/badge/gitmoji-%20😜%20😍-FFDD67.svg?style=flat-square"
     alt="Gitmoji"
@@ -12,6 +12,7 @@
 </p>
 
 > A place to tell people how & how not to talk to you! Mainly for Neurodivergent people :D
+> You can make a PR (or issue if you don't know how) to get a short url like "https://comm.stanfoc.dev/short/1"
 
 ### 🏠 [Homepage](https://comm.stanfoc.dev)
 
