@@ -12,7 +12,8 @@
 </p>
 
 > A place to tell people how & how not to talk to you! Mainly for Neurodivergent people :D
-> You can make a PR (or issue if you don't know how) to get a short url like "https://comm.stanfoc.dev/short/1"
+> 
+> You can make a PR (or an issue if you don't know how) to get a short url like "https://comm.stanfoc.dev/short/1"
 
 ### 🏠 [Homepage](https://comm.stanfoc.dev)
 
