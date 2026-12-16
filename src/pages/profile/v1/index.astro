@@ -18,7 +18,6 @@ import custom_tbh from '../../../assets/tbh.jpg';
 
 		<p id="implied"></p>
 		<p id="nudges"></p>
-		<p id="implied"></p>
 		<p id="quiet"></p>
 		<p id="methods"></p>
 
@@ -42,14 +41,12 @@ import custom_tbh from '../../../assets/tbh.jpg';
 	</style>
 
 	<script>
+import { futimes } from "node:fs";
+
 		const params = new URLSearchParams(window.location.search);
 		
 		const name = params.get("name") ?? "User";
 		const about = params.get("about") ?? "";
-
-		const linka = params.get("linka") ?? ""; // It is going a, b, c, etc. if you couldn't tell
-		const linkb = params.get("linkb") ?? "";
-		const linkc = params.get("linkc") ?? "";
 
 		const implied = params.get("implied") ?? "";
 		const nudges = params.get("nudges") ?? "";
@@ -70,15 +67,6 @@ import custom_tbh from '../../../assets/tbh.jpg';
 		document.getElementById("quiet").textContent = `${quiet}`;
 		document.getElementById("methods").textContent = `${methods}`;
 		
-		document.getElementById("linka").textContent = `${linka}`;
-		document.getElementById("linka").href = `${linka}`;
-
-		document.getElementById("linkb").textContent = `${linkb}`;
-		document.getElementById("linkb").href = `${linkb}`;
-
-		document.getElementById("linkc").textContent = `${linkc}`;
-		document.getElementById("linkc").href = `${linkc}`
-		
 		document.getElementById("triggera").textContent = `${triggera}`;
 		document.getElementById("triggerb").textContent = `${triggerb}`;
 		document.getElementById("triggerc").textContent = `${triggerc}`;
@@ -90,5 +78,29 @@ import custom_tbh from '../../../assets/tbh.jpg';
 		if (custom_tbh == "on") {
 			document.getElementById("custom_tbh").hidden = false
 		}
+
+		function showLink(id) {
+			const el = document.getElementById(id);
+			const value = params.get(id);
+			
+			if (!value) {
+				el.parentElement.hidden = true;
+				return;
+			}
+
+			el.textContent = value;
+			try {
+				const url = new URL(value);
+				if (url.protocol === "https:" || url.protocol === "http:") {
+					el.href = url.href; // Mallory isn't here
+				}
+			} catch {
+				// MALLORY IS IN THE SERVER OH NO /s
+			}
+		}
+
+		showLink("linka")
+		showLink("linkb")
+		showLink("linkc")
 	</script>
 </Layout>
